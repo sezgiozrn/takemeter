@@ -1,4 +1,4 @@
-# Milestone 1: candidate distinctions
+# Candidate distinctions from the 40-comment reading
 
 **Community:** Hacker News, comment threads on security stories (pulled with `fetch_hn.py`).
 **Read:** the 40 comments in `data/reading_sample.md` (R-numbers below refer to them).

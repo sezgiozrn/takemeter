@@ -11,7 +11,7 @@ from the last year. Everything comes from the public Algolia HN API; no login.
 
 Writes:
   data/hn_pool.csv        every kept comment: id, story_title, url, text
-  data/reading_sample.md  40 random comments to read for Milestone 1
+  data/reading_sample.md  40 random comments to read before labelling
 
 Usernames are dropped on purpose: the classifier only needs the text.
 Standard library only.
@@ -35,7 +35,7 @@ DEFAULT_QUERIES = [
 
 def get(params):
     url = API + "?" + urllib.parse.urlencode(params)
-    req = urllib.request.Request(url, headers={"User-Agent": "takemeter-coursework"})
+    req = urllib.request.Request(url, headers={"User-Agent": "takemeter"})
     with urllib.request.urlopen(req, timeout=30) as r:
         return json.load(r)
 
@@ -102,7 +102,7 @@ def main():
 
     sample = rng.sample(rows, min(a.sample, len(rows)))
     with open("data/reading_sample.md", "w", encoding="utf-8") as f:
-        f.write("# Reading sample (Milestone 1)\n\nRead these before designing any "
+        f.write("# Reading sample\n\nRead these before designing any "
                 "labels. Note what makes some feel more substantial than others.\n\n")
         for i, r in enumerate(sample, 1):
             f.write(f"---\n\n### R{i:02d} · {r['story_title']}\n<{r['url']}>\n\n{r['text']}\n\n")

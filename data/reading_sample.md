@@ -1,4 +1,4 @@
-# Reading sample (Milestone 1)
+# Reading sample
 
 Read these before designing any labels. Note what makes some feel more substantial than others.
 

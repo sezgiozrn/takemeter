@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-The baseline. ← UNIT 6, MILESTONE 1
+The zero-shot baseline.
 
 Before you judge your trained model, find out how hard the task is without one.
 
@@ -24,8 +24,7 @@ accuracy.
     python baseline.py
     python baseline.py --trained results.json
 
-The first run downloads the model, about 1.6 GB. Do that before class, not
-during.
+The first run downloads the model, about 1.6 GB.
 """
 
 import argparse
@@ -290,7 +289,7 @@ def main():
 
     print(f"\nWrote {args.out}. Commit it.")
     print("\nBefore you look at your trained model's numbers: write one sentence")
-    print("predicting where it will beat this. Milestone 1 asks for it, and a")
+    print("predicting where it will beat this. A")
     print("prediction made after the fact isn't one.")
 
 

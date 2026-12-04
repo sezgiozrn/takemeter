@@ -1,6 +1,6 @@
-# AI201 pair 3 — pinned with BOTH lower and upper bounds, on purpose.
+# Pinned with BOTH lower and upper bounds, on purpose.
 #
-# Everything in this pair runs on YOUR MACHINE — reading your data, the
+# Everything here runs on YOUR MACHINE — reading your data, the
 # training notebook, and the baseline. No hosted model, no API key, no
 # account. This one install covers all of it.
 #
@@ -9,7 +9,7 @@
 # Reading and counting your labelled data
 pandas>=2.0,<3.0
 
-# The zero-shot baseline (unit 6) and the fine-tune (unit 5). Both run on your
+# The zero-shot baseline and the fine-tune. Both run on your
 # own machine — no API key, no account.
 transformers>=4.44,<5.0
 
